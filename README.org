@@ -1,59 +1,42 @@
+#+title: conao3.com
 #+author: conao3
-#+date: <2018-10-25 Thu>
 
 [[https://github.com/conao3/conao3.com][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/conao3.com.png]]
+
 [[https://github.com/conao3/conao3.com/blob/master/LICENSE][https://img.shields.io/github/license/conao3/conao3.com.svg?style=flat-square]]
 [[https://github.com/conao3/conao3.com/releases][https://img.shields.io/github/tag/conao3/conao3.com.svg?style=flat-square]]
-[[https://travis-ci.org/conao3/conao3.com][https://img.shields.io/travis/conao3/conao3.com/master.svg?style=flat-square]]
-[[https://app.codacy.com/project/conao3/conao3.com/dashboard][https://img.shields.io/codacy/grade/87ac5e31d6d94653a94e0a51ad11ddc4.svg?logo=codacy&style=flat-square]]
-[[https://www.patreon.com/conao3][https://img.shields.io/badge/patreon-become%20a%20patron-orange.svg?logo=patreon&style=flat-square]]
-[[https://twitter.com/conao_3][https://img.shields.io/badge/twitter-@conao__3-blue.svg?logo=twitter&style=flat-square]]
-[[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][https://img.shields.io/badge/chat-on_slack-blue.svg?logo=slack&style=flat-square]]
 
-* Table of Contents
-- [[#description][Description]]
-- [[#install][Install]]
-- [[#usage][Usage]]
-- [[#information][Information]]
-  - [[#donation][Donation]]
-  - [[#community][Community]]
-  - [[#contribute][Contribute]]
-  - [[#license][License]]
-  - [[#author][Author]]
-  - [[#contributors][Contributors]]
+* About
 
-* Description
+This repository contains the source for [[https://conao3.com][conao3.com]], my personal website.
 
-* Install
+* Getting Started
 
-* Usage
+Clone the repository and follow the setup instructions for your environment.
 
-* Information
-** Donation
-I love OSS and I am dreaming of working on it as *full-time* job.
+#+begin_src shell
+git clone https://github.com/conao3/conao3.com.git
+cd conao3.com
+#+end_src
 
-*With your support*, I will be able to spend more time at OSS!
+* Support
 
-[[https://www.patreon.com/conao3][https://c5.patreon.com/external/logo/become_a_patron_button.png]]
+If you find my work helpful, consider supporting me on [[https://www.patreon.com/conao3][Patreon]]. Your support helps me dedicate more time to open source development.
 
-** Community
-All feedback and suggestions are welcome!
+* Community
 
-You can use github issues, but you can also use [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][Slack]]
-if you want a more casual conversation.
+Feedback and suggestions are always welcome. Feel free to open an issue on GitHub, or join the [[https://join.slack.com/t/conao3-support/shared_invite/enQtNjUzMDMxODcyMjE1LTA4ZGRmOWYwZWE3NmE5NTkyZjk3M2JhYzU2ZmRkMzdiMDdlYTQ0ODMyM2ExOGY0OTkzMzZiMTNmZjJjY2I5NTM][Slack community]] for more casual discussion.
 
-** Contribution
-Feel free to send PR!
+* Contributing
 
-** License
-#+begin_example
-  The MIT License (MIT)
-  Copyright (c) Naoya Yamashita - https://conao3.com
-  https://github.com/conao3/conao3.com/blob/master/LICENSE
-#+end_example
+Contributions are welcome. Please feel free to submit a pull request.
 
-** Author
-- Naoya Yamashita ([[https://github.com/conao3][conao3]])
+* License
 
-** Contributors
-- Not yet... Now send PR and add your name!!
+MIT License. See [[https://github.com/conao3/conao3.com/blob/master/LICENSE][LICENSE]] for details.
+
+Copyright (c) Naoya Yamashita
+
+* Author
+
+Naoya Yamashita ([[https://github.com/conao3][conao3]])
