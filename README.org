@@ -1,8 +1,8 @@
 #+author: conao3
 
-#+html: <p align="center"><img src="docs/assets/banner.png" alt="conao3.com: Source code for my personal website, conao3.com" width="880"></p>
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="conao3.com: Notes about my personal website, conao3.com" width="880"></p>
 
-#+html: <p align="center"><strong>Source code for my personal website, conao3.com</strong></p>
+#+html: <p align="center"><strong>Notes about my personal website, conao3.com</strong></p>
 
 #+html: <p align="center"><a href="https://github.com/conao3/conao3.com/stargazers"><img src="https://img.shields.io/github/stars/conao3/conao3.com?style=flat" alt="GitHub stars"></a></p>
 
