@@ -1,10 +1,14 @@
-#+title: conao3.com
 #+author: conao3
 
-[[https://github.com/conao3/conao3.com][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/conao3.com.png]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="conao3.com: Source code for my personal website, conao3.com" width="880"></p>
 
-[[https://github.com/conao3/conao3.com/blob/master/LICENSE][https://img.shields.io/github/license/conao3/conao3.com.svg?style=flat-square]]
-[[https://github.com/conao3/conao3.com/releases][https://img.shields.io/github/tag/conao3/conao3.com.svg?style=flat-square]]
+#+html: <p align="center"><strong>Source code for my personal website, conao3.com</strong></p>
+
+#+html: <p align="center"><a href="https://github.com/conao3/conao3.com/stargazers"><img src="https://img.shields.io/github/stars/conao3/conao3.com?style=flat" alt="GitHub stars"></a></p>
+
+#+html: <p align="center"><a href="#about">About</a> | <a href="#getting-started">Getting Started</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+
+#+html: <h1>conao3.com</h1>
 
 * About
 
