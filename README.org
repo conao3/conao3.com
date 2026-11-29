@@ -6,22 +6,13 @@
 
 #+html: <p align="center"><a href="https://github.com/conao3/conao3.com/stargazers"><img src="https://img.shields.io/github/stars/conao3/conao3.com?style=flat" alt="GitHub stars"></a></p>
 
-#+html: <p align="center"><a href="#about">About</a> | <a href="#getting-started">Getting Started</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+#+html: <p align="center"><a href="#about">About</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
 
 #+html: <h1>conao3.com</h1>
 
 * About
 
-This repository contains the source for [[https://conao3.com][conao3.com]], my personal website.
-
-* Getting Started
-
-Clone the repository and follow the setup instructions for your environment.
-
-#+begin_src shell
-git clone https://github.com/conao3/conao3.com.git
-cd conao3.com
-#+end_src
+This repository holds notes about [[https://conao3.com][conao3.com]], my personal website. The site redirects to [[https://s.conao3.com/][s.conao3.com]], and its source is in [[https://github.com/conao3/blog-stasis-src][conao3/blog-stasis-src]].
 
 * Support
 
@@ -37,7 +28,7 @@ Contributions are welcome. Please feel free to submit a pull request.
 
 * License
 
-MIT License. See [[https://github.com/conao3/conao3.com/blob/master/LICENSE][LICENSE]] for details.
+MIT License.
 
 Copyright (c) Naoya Yamashita
 
